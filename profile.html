@@ -1,0 +1,25 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Perfil - Riot Stats Hub</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <header><div class="logo">Riot Stats Hub</div><nav>
+    <a href="index.html">Home</a><a href="profile.html" class="active">Perfil</a>
+  </nav></header>
+  <section class="hero"><h1>Buscar Invocador/Agente</h1>
+    <input id="nick" placeholder="Nick#TAG ou Invocador" style="padding:.6rem;width:260px;border:none;border-radius:4px;">
+    <button onclick="search()" style="margin-left:.5rem;padding:.6rem 1rem;border:none;border-radius:4px;background:var(--primary);color:#000;cursor:pointer;">Buscar</button>
+  </section>
+  <footer>Riot Stats Hub © 2026 — Fan-site não oficial</footer>
+  <script>
+    function search(){
+      const v = document.getElementById('nick').value.trim();
+      if(!v){alert('Digite um nick');return;}
+      alert('Simulação: perfil de ' + v + ' (APIs necessárias para dados reais)');
+    }
+  </script>
+</body>
+</html>
